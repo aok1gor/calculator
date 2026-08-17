@@ -17,3 +17,20 @@ let number1 = 0;
 let number2 = 0;
 let operator = "";
 
+// Setting up function operate
+function operate (rator, rand1, rand2) {
+    switch (rator) {
+        case "+":
+            add(rand1, rand2);
+            break
+        case "-":
+            subtract(rand1,rand2);
+            break;
+        case "*":
+            multiply(rand1, rand2);
+            break;
+        case "/":
+            divide(rand1, rand2);
+            break;
+        }
+}
